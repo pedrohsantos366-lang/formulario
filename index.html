@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário</title>
+</head>
+<body>
+
+    <main>
+        <form class="formulario">
+
+            <fieldset class="grupo-campos">
+                <legend class="titulo-secao">Dados Pessoais</legend>
+
+                <label class="rotulo" for="nome">Nome:</label>
+                <input class="campo-texto" id="nome" type="text">
+
+                <label class="rotulo" for="endereco">Endereço:</label>
+                <input class="campo-texto" id="endereco" type="text">
+
+                <label class="rotulo" for="cdd">Cidade:</label>
+                <input class="campo-texto" id="cdd" type="text">
+
+                <label class="rotulo" for="estado">Estado:</label>
+
+                <select class="campo-selecao" id="estado">
+                    <option>Rio de Janeiro</option>
+                    <option>São Paulo</option>
+                    <option>Minas Gerais</option>
+                    <option>Bahia</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="grupo-campos">
+                <legend class="titulo-secao">Dados Profissionais</legend>
+
+                <label class="rotulo" for="cargo">Natureza do Cargo:</label>
+
+                <select class="campo-selecao" id="cargo">
+                    <option>Gerência</option>
+                    <option>Financeiro</option>
+                    <option>Recepção</option>
+                    <option>Administrativo</option>
+                    <option>Jurídico</option>
+                </select>
+
+                <p class="titulo-interesse">Área de Interesse:</p>
+
+                <div class="opcao">
+                    <input class="caixa-marcacao" type="checkbox" id="box1">
+                    <label class="rotulo-opcao" for="box1">Computação</label>
+                </div>
+
+                <div class="opcao">
+                    <input class="caixa-marcacao" type="checkbox" id="box2">
+                    <label class="rotulo-opcao" for="box2">Biologia</label>
+                </div>
+
+                <div class="opcao">
+                    <input class="caixa-marcacao" type="checkbox" id="box3">
+                    <label class="rotulo-opcao" for="box3">Meio Ambiente</label>
+                </div>
+
+                <div class="opcao">
+                    <input class="caixa-marcacao" type="checkbox" id="box4">
+                    <label class="rotulo-opcao" for="box4">Engenharia</label>
+                </div>
+
+                <div class="opcao">
+                    <input class="caixa-marcacao" type="checkbox" id="box5">
+                    <label class="rotulo-opcao" for="box5">História</label>
+                </div>
+
+                <label class="rotulo" for="bio">Mini Currículo:</label>
+
+                <textarea class="campo-textarea" id="bio" rows="4" cols="50"></textarea>
+            </fieldset>
+
+            <div class="grupo-bnt">
+                <button class="bnt bnt-enviar" type="submit">
+                    Enviar
+                </button>
+
+                <button class="bnt bnt-limpar" type="reset">
+                    Limpar
+                </button>
+            </div>
+
+        </form>
+    </main>
+
+</body>
+</html>
